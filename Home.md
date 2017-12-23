@@ -45,11 +45,11 @@ Webhooks by Zapier listen for selected changes that occur on another app. This w
     * Create the title name (e.g. Deleted Repo: [Repository Full Name] )
     * Enter content into the body of the issue and mention users/collaborators if desired
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/13.png)
-*Lastly, test to make sure this webhook is working
-    *Delete a repo, not the one you set notifications to
+* Lastly, test to make sure this webhook is working
+    * Delete a repo, not the one you set notifications to
     * Check the repo where notifications are sent to and a user should see an issue with the deleted repo name and a body message with mentions other users and possibly it is assigned to someone
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/14.png)
-*Lastly, Create a name for this zap and turn it on/off whenever needed
+* Lastly, Create a name for this zap and turn it on/off whenever needed
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/15.png)
 
 ## Authors
