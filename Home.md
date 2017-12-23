@@ -9,17 +9,13 @@ Webhooks by Zapier listens for repository events to know when a repository has b
 ### Getting Started
 * Once, an account is created and you are logged in, it will navigate you to their [integrations page](https://zapier.com/apps/integrations)
 * Here, you will search for Webhooks by Zapier and select it to add it to your filter
-
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/1.png)
 * Next, you will search for Github and also, select it to add it to your filter
-
-![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/2.png
+![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/2.png)
 * Then, on the the upper right corner of the screen you will select create a zap 
-
-![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/3.png
+![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/3.png)
 * You will first click on `Webhooks`
-
-![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/4.png
+![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/4.png)
 * Click create this zap and now you are going to set up the catch hook which will be the event that we listen for (i.e. deleting a repo)
 
 ![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/5.png
