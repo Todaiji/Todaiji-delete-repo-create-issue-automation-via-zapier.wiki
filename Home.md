@@ -25,10 +25,10 @@ Webhooks by Zapier listen for selected changes that occur on another app. This w
 	* In payload url, enter the custom webhook url created from Zapier
 	* Select Application/JSON
 	* Select `Let me select individual events`, then mark off `Repository` events and click `create webhook`
-*Navigate to the other tab where Zapier was and click `Ok, I did this`
+* Navigate to the other tab where Zapier was and click `Ok, I did this`
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/7.png)
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/8.png)
-* You will now test the webhook, create a repo and then delete a repo and it will come back as successful
+* Test the webhook, create a repo and then delete a repo and it will come back as successful
 ![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/9.png)
 * Click continue and begin set up the action step (the action that will occur when a repo is deleted)
 * Click on Github or search if it does not appear
