@@ -5,20 +5,44 @@ Webhooks by Zapier listens for repository events to know when a repository has b
 
 ### Getting Started
 * Once, an account is created and you are logged in, it will navigate you to their [integrations page](https://zapier.com/apps/integrations)
-* Here, you will search fro Webhooks by Zapier and select it to add it to your filter
+* Here, you will search for Webhooks by Zapier and select it to add it to your filter
+![](https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/1.png)
 * Next, you will search for Github and also, select it to add it to your filter
-* Then, when you scroll further down, you will see suggested intregations
-* Select the perfect match from your selected apps `Create GitHub issues from new webhooks`
-* Click `use this zap` and you are now navigated to the page where you can create [this specific zap](https://zapier.com/app/editor/template/11509)
-* Click create this zap and now you are going to set up the catch hook, click next and then copy the custom webhook url (e.g. https://hooks.zapier.com/hooks/catch/33335160/224eocn/)
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/2.png
+* Then, on the the upper right corner of the screen you will select create a zap ![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/3.png
+* You will first click on `Webhooks`
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/4.png
+* Click create this zap and now you are going to set up the catch hook which will be the event that we listen for (i.e. deleting a repo)
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/5.png
+* Then, click `Save and Continue` and then pick off the child key of "action": "deleted", this will specifically look for repos that have been deleted
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/6.png
+* Now, you must copy the custom webhook url
 * Navigate to github in another tab to create a [webhook](https://github.com/organizations/yourorg/settings/hooks/new)
 	* In payload url enter your custom webhook url
 	* Select Application/JSON
-	* Select 'Send Me Everything' and click create webhook
-*Navigate to the other tab where Zapier was and click `Ok, I did this` (this will now test the web hook and it should come back successful) 
-* Click conitnue and now we set up our triggger (the even that will cause the action of creating a new issue to occur)
-* click create new issue and `Continue`
-* In this step you will have to connect to your github account so it can authorize and authenicate that you wish send an issue when a repo event occurs
+	* Select 'Let me select individual events', then check off repo events and click create webhook
+*Navigate to the other tab where Zapier was and click `Ok, I did this`
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/7.png
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/8.png
+* You will now test your webhook, create a repo and then delete  a repo and it should come back succesful
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/9.png
+* Click continue and now we set up our action (the event that will occur when a repo is deleted)
+* Click on Github or search if it does not appear for you
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/10.png
+* Next we will create an issue
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/11.png
+* To create issues remotely or through webhooks, it has to be authenicated/authorized through github.
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/12.png
+* Next, you will enter the fields of the github issue you want added each time an repo is deleted.
+    * First, you will add the name of the repo where you want to add the issues to
+    * Next, you can create the tiel name which I did as Deleted Repo: then the repo's name
+    * Now, you can enter content into the body of the issue and mention users/collaborators
+    *Lastly, I mentioned myself, but there are many things you can add to the various fields
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/13.png
+*Now, you will test, if it's all working. So, you must delete a repo, not the one you set notifications to. Once, you deleted the repo, check the repo where notifications are sent to and you should see an issues witht he deelted repo name and a body message with mentions of other user and possibly it assigned to someome.
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/14.png
+*Lastly, you can create a name for this zap and turn it on/off whenever you want
+![]https://github.com/Todaiji/Todaiji-delete-repo-create-issue-automation-via-zapier/blob/master/step-by-step-images/15.png
 
 
 
